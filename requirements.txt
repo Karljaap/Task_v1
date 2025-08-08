@@ -1,4 +1,7 @@
 streamlit
 pandas
-folium
-streamlit-folium
+python-dotenv
+msal
+requests
+openpyxl
+st-aggrid
